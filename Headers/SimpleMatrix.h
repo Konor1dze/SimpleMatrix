@@ -1,7 +1,3 @@
-//
-// Created by konor on 8/5/26.
-//
-
 #ifndef SIMPLEMATRIX_SIMPLEMATRIX_H
 #define SIMPLEMATRIX_SIMPLEMATRIX_H
 

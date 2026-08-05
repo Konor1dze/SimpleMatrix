@@ -1,7 +1,3 @@
-//
-// Created by konor on 8/5/26.
-//
-
 #include "../Headers/SimpleMatrix.h"
 
 #include <iostream>
