@@ -1,0 +1,1 @@
+SimpleMatrix is a lightweight console library written in C++ that allows you to create, manipulate, and safely work with mathematical matrices. It features dynamic memory management and advanced proxy-based two-dimensional indexing. Note: This project unfinished and was created for educational and practice purposes only. Please do not use it for serious production tasks.
